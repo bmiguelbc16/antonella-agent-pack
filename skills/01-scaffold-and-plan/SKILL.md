@@ -1,9 +1,9 @@
 ---
-name: 01_Scaffold_And_Plan
-description: Step 1 - Initialization, Architecture Design, and Configuration for a new Antonella plugin.
+name: 01-scaffold-and-plan
+description: Scaffold and plan a new WordPress plugin with Antonella Framework. Use when starting a new plugin, defining architecture, and generating implementation plan artifacts.
 ---
 
-# Skill: 01_Scaffold_And_Plan (Project Initialization & Architecture)
+# Skill: 01-scaffold-and-plan (Project Initialization & Architecture)
 
 ## 📜 Source of Truth
 > **Standard**: [Architecture Standards](../../normative/architecture_standards.md)

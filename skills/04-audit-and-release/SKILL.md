@@ -1,9 +1,9 @@
 ---
-name: 04_Audit_And_Release
-description: Final Step - Master Quality Assurance, Security Audit, and Production Packaging.
+name: 04-audit-and-release
+description: Audit, harden, and package Antonella plugins for production release. Use as the final QA and deployment gate before generating the distributable ZIP.
 ---
 
-# Skill: 04_Audit_And_Release (Sentinel & Packaging)
+# Skill: 04-audit-and-release (Sentinel & Packaging)
 
 ## 📜 Source of Truth
 > **All Standards**: `../../normative/` (Security, Architecture, Database, Deployment, OOP)

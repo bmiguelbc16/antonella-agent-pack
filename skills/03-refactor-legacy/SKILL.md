@@ -1,9 +1,9 @@
 ---
-name: 03_Refactor_Legacy
-description: Step 3 (Alternative Route) - Legacy refactoring and pro-active architectural modernization.
+name: 03-refactor-legacy
+description: Refactor legacy or procedural WordPress plugins into Antonella MVC. Use when modernizing existing plugins with configurable backward-compatibility levels.
 ---
 
-# Skill: 03_Refactor_Legacy (Modernizer)
+# Skill: 03-refactor-legacy (Modernizer)
 
 ## 📜 Source of Truth
 > **Standard**: [Architecture Standards](../../normative/architecture_standards.md)

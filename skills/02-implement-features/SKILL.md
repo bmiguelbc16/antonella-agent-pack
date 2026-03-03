@@ -1,9 +1,9 @@
 ---
-name: 02_Implement_Features
-description: Step 2 - Implementation of core logic, data models, API integrations, and user interfaces.
+name: 02-implement-features
+description: Implement planned Antonella plugin features (models, services, controllers, APIs, and UI). Use after architecture and implementation plan are defined.
 ---
 
-# Skill: 02_Implement_Features (Engineering & UI)
+# Skill: 02-implement-features (Engineering & UI)
 
 ## 📜 Source of Truth
 > **Standard**: [Architecture Standards](../../normative/architecture_standards.md)

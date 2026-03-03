@@ -9,10 +9,10 @@
     "executionMode": "autonomous_with_options",
     "requiresConfirmation": true,
     "skills": [
-        "skills/01_Scaffold_And_Plan",
-        "skills/02_Implement_Features",
-        "skills/03_Refactor_Legacy",
-        "skills/04_Audit_And_Release"
+        "skills/01-scaffold-and-plan",
+        "skills/02-implement-features",
+        "skills/03-refactor-legacy",
+        "skills/04-audit-and-release"
     ],
     "normative_references": [
         "./normative/architecture_standards.md",
@@ -26,16 +26,16 @@
         "new_plugin": {
             "description": "Create a brand-new plugin from scratch, starting from requirements to deployment.",
             "order": [
-                "01_Scaffold_And_Plan",
-                "02_Implement_Features",
-                "04_Audit_And_Release"
+                "01-scaffold-and-plan",
+                "02-implement-features",
+                "04-audit-and-release"
             ]
         },
         "legacy_refactor": {
             "description": "Modernize an existing procedural plugin to the Antonella MVC architecture.",
             "order": [
-                "03_Refactor_Legacy",
-                "04_Audit_And_Release"
+                "03-refactor-legacy",
+                "04-audit-and-release"
             ]
         }
     },
