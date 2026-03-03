@@ -1,0 +1,48 @@
+{
+    "name": "antonella-agent-pack",
+    "version": "2.0.0",
+    "description": "Premium 4-step autonomous agent workflow for modern WordPress plugin development using Antonella Framework.",
+    "supportedStacks": [
+        "wordpress",
+        "antonella_framework"
+    ],
+    "executionMode": "autonomous_with_options",
+    "requiresConfirmation": true,
+    "skills": [
+        "skills/01_Scaffold_And_Plan",
+        "skills/02_Implement_Features",
+        "skills/03_Refactor_Legacy",
+        "skills/04_Audit_And_Release"
+    ],
+    "normative_references": [
+        "./normative/architecture_standards.md",
+        "./normative/security_standards.md",
+        "./normative/database_standards.md",
+        "./normative/deployment.md",
+        "./normative/placeholders.md",
+        "./normative/oop_standards.md"
+    ],
+    "workflow_variants": {
+        "new_plugin": {
+            "description": "Create a brand-new plugin from scratch, starting from requirements to deployment.",
+            "order": [
+                "01_Scaffold_And_Plan",
+                "02_Implement_Features",
+                "04_Audit_And_Release"
+            ]
+        },
+        "legacy_refactor": {
+            "description": "Modernize an existing procedural plugin to the Antonella MVC architecture.",
+            "order": [
+                "03_Refactor_Legacy",
+                "04_Audit_And_Release"
+            ]
+        }
+    },
+    "maintainers": [
+        {
+            "name": "Antonella Community",
+            "role": "Maintainer"
+        }
+    ]
+}
