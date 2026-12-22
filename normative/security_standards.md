@@ -32,14 +32,18 @@ Nonces (Numbers used ONCE) protect against Cross-Site Request Forgery.
 
 **Controller:**
 ```php
-Security::verify_nonce_or_die($_POST['_wpnonce'], 'my_action');
+if (!Security::verify_nonce('_wpnonce', 'my_action')) {
+    wp_die('Invalid nonce');
+}
 ```
 
 ### Capability Checks
 Administrative or sensitive actions must be gated by WordPress Capabilities.
 
 ```php
-Security::check_user_capability_or_die('manage_options');
+if (!Security::check_user_capability('manage_options')) {
+    wp_die('Unauthorized');
+}
 ```
 
 ### SQL Safety (SQL Injection)

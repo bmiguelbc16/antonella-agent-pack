@@ -41,20 +41,20 @@ If you have the `stitch-ui` skill pack installed, I will delegate the UI creatio
 
 ### 🧭 Phase 1: Data Engineering
 - **Models**: Create `src/Models/` classes for custom data. Use `$wpdb->prepare` for every raw query to ensure security against SQL injection.
-- **CPTs**: Ensure all post types are registered correctly in `config/Config.php`.
+- **CPTs**: Ensure all post types are registered correctly in `src/Config.php`.
 
 ### 🧭 Phase 2: Logic Engineering (Services)
 Extract complex business rules into `src/Services/` to ensure code reusability and testability. Do not place business logic directly in the Controllers.
 
 ### 🧭 Phase 3: Delivery Mechanism (Controllers)
-- Map routes in `config/Config.php`.
+- Map routes in `src/Config.php`.
 - Build "Thin Controllers" that orchestrate between Services and Views.
 - Implement API endpoints or Webhooks with strict input validation using the `CH\Security` classes.
 
 ### 🧭 Phase 4: UI Build (Based on User Option)
-- **If Option A:** Write the PHP Views in `src/Views/` ensuring separation of concerns (no inline PHP logic beyond `echo` or simple loops).
+- **If Option A:** Write the PHP Views in `resources/views/` ensuring separation of concerns (no inline PHP logic beyond `echo` or simple loops).
 - **If Option B:** Ensure the API Controllers are perfectly structured (returning standard JSON with proper HTTP status codes).
-- **If Option C:** Output the required `stitch-ui` context block (JSON) to hand off the prompt to the external UI generator. Once the generator produces the HTML, integrate it into `src/Views/`.
+- **If Option C:** Output the required `stitch-ui` context block (JSON) to hand off the prompt to the external UI generator. Once the generator produces the HTML, integrate it into `resources/views/`.
 
 ---
 

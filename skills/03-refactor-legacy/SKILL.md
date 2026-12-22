@@ -52,7 +52,7 @@ Keep legacy function names in the main plugin file or a dedicated `legacy-functi
 *Example:* `function my_old_function() { return (new MyController())->newMethod(); }`
 
 ### 🧭 Phase 4: Route Translation
-Move inline `$_POST`/`$_GET` handling from procedural files into standard Antonella `config/Config.php` routing definitions mapped to the new Controllers.
+Move inline `$_POST`/`$_GET` handling from procedural files into standard Antonella `src/Config.php` routing definitions mapped to the new Controllers.
 
 ---
 
