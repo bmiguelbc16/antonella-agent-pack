@@ -15,10 +15,8 @@ All projects must follow this layout to ensure compatibility with modern tools a
 │   ├── Controllers/   # Request orchestration (Web, API, CLI).
 │   ├── Models/        # Data persistence (Custom Tables abstraction).
 │   ├── Services/      # Reusable business logic (The "Core" of your app).
-│   ├── Middleware/    # Request filtering (Permissions, Logging).
 │   └── Helpers/       # Utility functions and stateless logic.
-├── config/
-│   └── Config.php     # Centralized Registry (Hooks, Routes, CPTs).
+│   └── Config.php     # Centralized Registry class (Hooks, Routes, CPTs).
 ├── resources/
 │   └── views/         # UI Templates (Blade or PHP).
 ├── assets/            # Public-facing assets (JS, CSS, Images).

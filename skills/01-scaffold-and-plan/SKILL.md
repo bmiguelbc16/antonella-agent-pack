@@ -57,11 +57,11 @@ Only proceed here **AFTER** the user has confirmed the configuration.
 
 ```bash
 # Replace [plugin-slug] with the confirmed slug
-composer create-project antonella-framework/antonella-framework [plugin-slug]
+composer create-project cehojac/antonella-framework-for-wp [plugin-slug]
 cd [plugin-slug]
 ```
 
-*(If Composer fails, clone manually `git clone https://github.com/antonella-framework/antonella-framework [plugin-slug]` and run `composer install`)*
+*(If Composer fails, clone manually `git clone https://github.com/cehojac/antonella-framework-for-wp [plugin-slug]` and run `composer install`)*
 
 ### 🧭 Phase 2: Configure Plugin Identity
 
@@ -82,9 +82,9 @@ php antonella namespace [PluginNamespace]
 
 Generate the required components based on the user's selected scope and options:
 
-*   For Admin UI/Controllers: `php antonella make [ControllerName]`
-*   For API: `php antonella make ApiController`
-*   For Custom Post Types: `php antonella cpt [PostTypeName]`
+*   For Admin UI/Controllers: `php antonella make:controller [ControllerName]`
+*   For API: `php antonella make:controller ApiController`
+*   For Custom Post Types: `php antonella make:cpt [PostTypeName]`
 
 Install optional modules if requested:
 *   `php antonella add blade`
